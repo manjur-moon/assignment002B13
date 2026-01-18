@@ -231,16 +231,22 @@ body {
   font-size: 14px;
   text-decoration: none;
   transition: 0.3s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .btn.primary {
-  background: linear-gradient(135deg, #ff3cac, #784ba0);
+  /* background: linear-gradient(135deg, #ff3cac, #784ba0); */
+  background: var(--Linear, linear-gradient(47.64deg, rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1)));
   color: #fff;
 }
 
 .btn.secondary {
-  border: 1px solid #5affc6;
+  border: 1px solid #16553f;
   color: #5affc6;
+  background: none;
 }
 
 .btn:hover {
@@ -370,7 +376,8 @@ body {
   font-size: 12px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #b6b6d9;
+  /* color: #b6b6d9; */
+  color: var(--#FFFFFF, rgba(255, 255, 255, 1));
 }
 
 /* ===============================
@@ -415,4 +422,141 @@ body {
     font-size: 48px;
   }
 }
+
+
+
+/* featured */
+
+
+body {
+  
+  background: #14001f;
+  color: #fff;
+}
+
+/* Section */
+.featured {
+  padding: 80px 20px;
+  background: radial-gradient(circle at top, #2a0b4f, #12001f);
+}
+
+/* Container */
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+/* Title */
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+
+/* Grid */
+.episode-grid {
+  display: grid;
+  gap: 24px;
+}
+
+/* Card */
+.episode-card {
+  background: #2b0f4d;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Thumbnail */
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Play Button */
+.play-btn {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff3cac, #784ba0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(226, 15, 135, 0.6);
+}
+
+/* Content */
+.content {
+  padding: 20px;
+}
+
+.content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d6c7e4;
+  margin-bottom: 16px;
+}
+
+.duration {
+  font-size: 13px;
+  color: #3cff8f;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+
+/* Small devices (≤576px) */
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .episode-grid {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+}
+
+/* Large devices (≥992px) */
+@media (min-width: 992px) {
+  .episode-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .thumb img {
+    height: 220px;
+  }
+}
+
+
+
+ 
 
