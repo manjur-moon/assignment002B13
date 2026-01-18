@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 body {
@@ -114,7 +114,7 @@ body {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
+@media (max-width: 576px) {
   .hamburger {
     display: flex;
   }
@@ -132,7 +132,7 @@ body {
     display: none;
   }
 
-  #menu-toggle:checked ~ .nav-links {
+  #menu-toggle:checked  .nav-links {
     display: flex;
   }
 }
